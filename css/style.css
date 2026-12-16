@@ -1,0 +1,10 @@
+body {background-color:skyblue; font-family: Arial, sans-serif; margin: 0; padding: 0;}
+h1 {color:blue; font-size: 32px;}
+p {color:darkgreen; font-size: 16px;}
+a {color:brown; font-size: 16px;}
+table, th, td {border: 2px solid black; text-align: center;} 
+table {border-collapse: collapse;}
+.card {background-color:lightgray; border: 1px solid #ccc; border-radius: 10px; padding: 20px; margin: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);}
+#title {text-align: center; font-size: 36px; color: darkblue; margin-top: 20px;}
+h1, h2, h3 {font-family: 'Helvetica Neue', sans-serif;}
+nav a {color:aliceblue; font-weight: bold;}
